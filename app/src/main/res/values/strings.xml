@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pay Calculator</string>
+    <string name="title_about">About</string>
+    <string name="menu_about">About</string>
+
+    <string name="hours_hint">Hours worked (e.g., 42.5)</string>
+    <string name="rate_hint">Hourly rate (e.g., 20.00)</string>
+    <string name="tax_hint">Tax rate (e.g., 0.13 or 13)</string>
+    <string name="calc">Calculate</string>
+    <string name="open_about">Open About</string>
+
+    <string name="output_header">Results</string>
+    <string name="pay_label">Base pay:</string>
+    <string name="overtime_label">Overtime pay:</string>
+    <string name="total_label">Total pay:</string>
+    <string name="tax_label">Tax (on base pay):</string>
+
+    <string name="money_format">$%.2f</string>
+    <string name="err_enter_all">Please enter hours, rate, and tax rate.</string>
+    <string name="err_negative">Inputs cannot be negative.</string>
+</resources>
